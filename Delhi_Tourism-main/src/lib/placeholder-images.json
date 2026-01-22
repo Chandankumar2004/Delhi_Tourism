@@ -1,0 +1,136 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-india-gate",
+      "description": "A wide shot of India Gate on a clear day",
+      "imageUrl": "https://images.unsplash.com/photo-1665558646240-b2190160c400?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxJbmRpYSUyMEdhdGV8ZW58MHx8fHwxNzY2MDUyOTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "India Gate"
+    },
+    {
+      "id": "hero-qutub-minar",
+      "description": "The towering Qutub Minar against a blue sky",
+      "imageUrl": "https://images.unsplash.com/photo-1681708405327-5ad7c550f6ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxRdXR1YiUyME1pbmFyfGVufDB8fHx8MTc2NjExOTI0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Qutub Minar"
+    },
+    {
+      "id": "hero-lotus-temple",
+      "description": "The modern architecture of the Lotus Temple",
+      "imageUrl": "https://images.unsplash.com/photo-1722477249866-0a920e6d3013?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxMb3R1cyUyMFRlbXBsZXxlbnwwfHx8fDE3NjYxMTkyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Lotus Temple"
+    },
+    {
+      "id": "attraction-red-fort",
+      "description": "The majestic Red Fort in Old Delhi",
+      "imageUrl": "https://images.unsplash.com/photo-1705861144413-f02e38354648?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxSZWQlMjBGb3J0fGVufDB8fHx8MTc2NjExOTI0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Red Fort"
+    },
+    {
+      "id": "attraction-humayuns-tomb",
+      "description": "Humayun's Tomb gardens",
+      "imageUrl": "https://images.unsplash.com/photo-1692602553876-3e1bb351c51e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8SHVtYXl1biUyMFRvbWJ8ZW58MHx8fHwxNzY2MDUyOTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Humayun Tomb"
+    },
+    {
+      "id": "attraction-lodhi-garden",
+      "description": "Serene view of Lodhi Garden",
+      "imageUrl": "https://s7ap1.scene7.com/is/image/incredibleindia/lodhi-garden-delhi-delhi-4-attr-hero?qlt=82&ts=1742174558559",
+      "imageHint": "Lodhi Garden"
+    },
+    {
+      "id": "attraction-india-gate",
+      "description": "India Gate war memorial at dusk",
+      "imageUrl": "https://delhitourism.travel/images/places-to-visit/headers/india-gate-delhi-entry-fee-timings-holidays-reviews-header.jpg",
+      "imageHint": "India Gate"
+    },
+    {
+      "id": "attraction-jama-masjid",
+      "description": "The grand Jama Masjid mosque",
+      "imageUrl": "https://images.unsplash.com/photo-1599230080795-a48439229cb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxKYW1hJTIwTWFzamlkfGVufDB8fHx8MTc2NjEyOTIwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Jama Masjid"
+    },
+    {
+      "id": "attraction-akshardham",
+      "description": "The intricate architecture of Akshardham Temple",
+      "imageUrl": "https://images.unsplash.com/photo-1750405704388-1416715c359c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxBa3NoYXJkaGFtJTIwVGVtcGxlfGVufDB8fHx8MTc2NjEyOTIwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Akshardham Temple"
+    },
+    {
+      "id": "culinary-chole-bhature",
+      "description": "A plate of delicious Chole Bhature",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Chole_Bhature_from_Nagpur.JPG/960px-Chole_Bhature_from_Nagpur.JPG",
+      "imageHint": "Indian food"
+    },
+    {
+      "id": "culinary-butter-chicken",
+      "description": "Rich and creamy Butter Chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1764314108477-f026172e32a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjdXJyeSUyMGRpc2h8ZW58MHx8fHwxNzY2MDc5ODY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "curry dish"
+    },
+    {
+      "id": "culinary-biryani",
+      "description": "Aromatic and flavorful Biryani",
+      "imageUrl": "https://ministryofcurry.com/wp-content/uploads/2024/06/chicken-biryani-5.jpg",
+      "imageHint": "biryani rice"
+    },
+    {
+      "id": "culinary-kebab",
+      "description": "Grilled Kebabs on a skewer",
+      "imageUrl": "https://media.istockphoto.com/id/501266025/photo/seekh-kabab-5.jpg?s=612x612&w=0&k=20&c=D6JXEtB4OLF9A91nAfDYLlh507LlbmP_M9PZBoJqD9Q=",
+      "imageHint": "grilled kebabs"
+    },
+    {
+      "id": "culinary-paratha",
+      "description": "Stack of fresh Indian paratha bread",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe95xiHuHiPw5758xXzg-DieOtiZjI-oUUaQ&s",
+      "imageHint": "Indian bread"
+    },
+    {
+      "id": "culinary-jalebi",
+      "description": "Sweet and crispy Jalebi dessert",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyZ7QajdlvXKmlO_j7kTOttjYLAT2542TGYw&s",
+      "imageHint": "Indian dessert"
+    },
+    {
+      "id": "shopping-chandni-chowk",
+      "description": "Bustling market of Chandni Chowk",
+      "imageUrl": "https://images.unsplash.com/photo-1631733158391-3d3540795f09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYXJrZXQlMjBzdHJlZXR8ZW58MHx8fHwxNzY2MDg1NzUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "market street"
+    },
+    {
+      "id": "shopping-connaught-place",
+      "description": "The colonial architecture of Connaught Place",
+      "imageUrl": "https://images.unsplash.com/photo-1651103719942-4d9804f46676?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXR5JTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc2NjA3NDA1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city architecture"
+    },
+    {
+      "id": "shopping-dilli-haat",
+      "description": "Handicrafts at Dilli Haat",
+      "imageUrl": "https://images.unsplash.com/photo-1454873019514-eae2f086587a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmFmdCUyMG1hcmtldHxlbnwwfHx8fDE3NjYxMjg3NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "craft market"
+    },
+    {
+      "id": "chaat-gol-gappe",
+      "description": "Crispy Gol Gappe filled with tangy water",
+      "imageUrl": "https://t4.ftcdn.net/jpg/05/55/72/15/240_F_555721589_pK7nVb35mtnlcD7nSWndpZ057xkwV8wB.jpg",
+      "imageHint": "street food"
+    },
+    {
+      "id": "chaat-aloo-tikki",
+      "description": "Spicy Aloo Tikki chaat",
+      "imageUrl": "https://images.unsplash.com/photo-1632811126382-228432b43576?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmcmllZCUyMGFwcGV0aXplcnxlbnwwfHx8fDE3NjYxMjg3NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fried appetizer"
+    },
+    {
+      "id": "chaat-papri-chaat",
+      "description": "A plate of Papri Chaat with yogurt and chutneys",
+      "imageUrl": "https://images.unsplash.com/photo-1676448672201-5f5b868c17c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8SW5kaWFuJTIwc25hY2t8ZW58MHx8fHwxNzY2MTI4NzU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Indian snack"
+    },
+    {
+      "id": "chaat-dahi-bhalla",
+      "description": "Soft Dahi Bhalla soaked in sweet yogurt",
+      "imageUrl": "https://images.unsplash.com/photo-1502747220144-846486e80891?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx5b2d1cnQlMjBkaXNofGVufDB8fHx8MTc2NjEyODc1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yogurt dish"
+    }
+  ]
+}
